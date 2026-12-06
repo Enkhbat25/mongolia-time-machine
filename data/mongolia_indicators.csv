@@ -1,0 +1,393 @@
+year,indicator,label,unit,value,wb_code
+1992,cpi,Consumer price index (2010 = 100),index,2.28866320311081,FP.CPI.TOTL
+1993,cpi,Consumer price index (2010 = 100),index,8.42572477113284,FP.CPI.TOTL
+1994,cpi,Consumer price index (2010 = 100),index,15.8049753117949,FP.CPI.TOTL
+1995,cpi,Consumer price index (2010 = 100),index,15.8118530208078,FP.CPI.TOTL
+1996,cpi,Consumer price index (2010 = 100),index,23.2260233367848,FP.CPI.TOTL
+1997,cpi,Consumer price index (2010 = 100),index,31.7165551132908,FP.CPI.TOTL
+1998,cpi,Consumer price index (2010 = 100),index,34.6842865523854,FP.CPI.TOTL
+1999,cpi,Consumer price index (2010 = 100),index,37.3081325408318,FP.CPI.TOTL
+2000,cpi,Consumer price index (2010 = 100),index,41.6342115099872,FP.CPI.TOTL
+2001,cpi,Consumer price index (2010 = 100),index,44.2477409349141,FP.CPI.TOTL
+2002,cpi,Consumer price index (2010 = 100),index,44.6535257666791,FP.CPI.TOTL
+2003,cpi,Consumer price index (2010 = 100),index,46.9438028679966,FP.CPI.TOTL
+2004,cpi,Consumer price index (2010 = 100),index,50.8125141877898,FP.CPI.TOTL
+2005,cpi,Consumer price index (2010 = 100),index,57.2741218054709,FP.CPI.TOTL
+2006,cpi,Consumer price index (2010 = 100),index,60.1923337396722,FP.CPI.TOTL
+2007,cpi,Consumer price index (2010 = 100),index,65.9894351889476,FP.CPI.TOTL
+2008,cpi,Consumer price index (2010 = 100),index,84.4372206420154,FP.CPI.TOTL
+2009,cpi,Consumer price index (2010 = 100),index,90.8709196803468,FP.CPI.TOTL
+2010,cpi,Consumer price index (2010 = 100),index,99.9999999999999,FP.CPI.TOTL
+2011,cpi,Consumer price index (2010 = 100),index,108.411214953271,FP.CPI.TOTL
+2012,cpi,Consumer price index (2010 = 100),index,123.946905052146,FP.CPI.TOTL
+2013,cpi,Consumer price index (2010 = 100),index,136.949749424353,FP.CPI.TOTL
+2014,cpi,Consumer price index (2010 = 100),index,153.731545442232,FP.CPI.TOTL
+2015,cpi,Consumer price index (2010 = 100),index,162.549099282134,FP.CPI.TOTL
+2016,cpi,Consumer price index (2010 = 100),index,163.74102668292,FP.CPI.TOTL
+2017,cpi,Consumer price index (2010 = 100),index,170.784234051198,FP.CPI.TOTL
+2018,cpi,Consumer price index (2010 = 100),index,182.438973559454,FP.CPI.TOTL
+2019,cpi,Consumer price index (2010 = 100),index,195.758969878895,FP.CPI.TOTL
+2020,cpi,Consumer price index (2010 = 100),index,203.04849178504,FP.CPI.TOTL
+2021,cpi,Consumer price index (2010 = 100),index,217.990721824726,FP.CPI.TOTL
+2022,cpi,Consumer price index (2010 = 100),index,251.018436838687,FP.CPI.TOTL
+2023,cpi,Consumer price index (2010 = 100),index,276.992778265796,FP.CPI.TOTL
+2024,cpi,Consumer price index (2010 = 100),index,294.160233953163,FP.CPI.TOTL
+2025,cpi,Consumer price index (2010 = 100),index,319.473795398153,FP.CPI.TOTL
+1980,gdp_per_capita,GDP per person,US$,1235.14422497627,NY.GDP.PCAP.CD
+1981,gdp_per_capita,GDP per person,US$,1325.46680536613,NY.GDP.PCAP.CD
+1982,gdp_per_capita,GDP per person,US$,1429.62551800828,NY.GDP.PCAP.CD
+1983,gdp_per_capita,GDP per person,US$,1490.21297634746,NY.GDP.PCAP.CD
+1984,gdp_per_capita,GDP per person,US$,1119.71388466075,NY.GDP.PCAP.CD
+1985,gdp_per_capita,GDP per person,US$,1137.90764730312,NY.GDP.PCAP.CD
+1986,gdp_per_capita,GDP per person,US$,1469.42176378914,NY.GDP.PCAP.CD
+1987,gdp_per_capita,GDP per person,US$,1493.28238085822,NY.GDP.PCAP.CD
+1988,gdp_per_capita,GDP per person,US$,1543.33555521093,NY.GDP.PCAP.CD
+1989,gdp_per_capita,GDP per person,US$,1683.92432862486,NY.GDP.PCAP.CD
+1990,gdp_per_capita,GDP per person,US$,1220.17127664137,NY.GDP.PCAP.CD
+1991,gdp_per_capita,GDP per person,US$,1098.68017445549,NY.GDP.PCAP.CD
+1992,gdp_per_capita,GDP per person,US$,607.813424662797,NY.GDP.PCAP.CD
+1993,gdp_per_capita,GDP per person,US$,354.898613087701,NY.GDP.PCAP.CD
+1994,gdp_per_capita,GDP per person,US$,422.864349383041,NY.GDP.PCAP.CD
+1995,gdp_per_capita,GDP per person,US$,652.67456284915,NY.GDP.PCAP.CD
+1996,gdp_per_capita,GDP per person,US$,595.5810149554,NY.GDP.PCAP.CD
+1997,gdp_per_capita,GDP per person,US$,515.298004947316,NY.GDP.PCAP.CD
+1998,gdp_per_capita,GDP per person,US$,483.878066074871,NY.GDP.PCAP.CD
+1999,gdp_per_capita,GDP per person,US$,448.660368337533,NY.GDP.PCAP.CD
+2000,gdp_per_capita,GDP per person,US$,476.02755082717,NY.GDP.PCAP.CD
+2001,gdp_per_capita,GDP per person,US$,524.453483552485,NY.GDP.PCAP.CD
+2002,gdp_per_capita,GDP per person,US$,570.249213248399,NY.GDP.PCAP.CD
+2003,gdp_per_capita,GDP per person,US$,643.168068921658,NY.GDP.PCAP.CD
+2004,gdp_per_capita,GDP per person,US$,794.154552001815,NY.GDP.PCAP.CD
+2005,gdp_per_capita,GDP per person,US$,994.90010913241,NY.GDP.PCAP.CD
+2006,gdp_per_capita,GDP per person,US$,1329.89179579053,NY.GDP.PCAP.CD
+2007,gdp_per_capita,GDP per person,US$,1627.68787743359,NY.GDP.PCAP.CD
+2008,gdp_per_capita,GDP per person,US$,2127.42678594737,NY.GDP.PCAP.CD
+2009,gdp_per_capita,GDP per person,US$,1703.32756790019,NY.GDP.PCAP.CD
+2010,gdp_per_capita,GDP per person,US$,2625.21881402433,NY.GDP.PCAP.CD
+2011,gdp_per_capita,GDP per person,US$,3736.04201455077,NY.GDP.PCAP.CD
+2012,gdp_per_capita,GDP per person,US$,4328.89001905655,NY.GDP.PCAP.CD
+2013,gdp_per_capita,GDP per person,US$,4340.14310544449,NY.GDP.PCAP.CD
+2014,gdp_per_capita,GDP per person,US$,4126.23975800524,NY.GDP.PCAP.CD
+2015,gdp_per_capita,GDP per person,US$,3838.92126989984,NY.GDP.PCAP.CD
+2016,gdp_per_capita,GDP per person,US$,3619.90026383792,NY.GDP.PCAP.CD
+2017,gdp_per_capita,GDP per person,US$,3645.96708669551,NY.GDP.PCAP.CD
+2018,gdp_per_capita,GDP per person,US$,4107.64288528468,NY.GDP.PCAP.CD
+2019,gdp_per_capita,GDP per person,US$,4347.54610314873,NY.GDP.PCAP.CD
+2020,gdp_per_capita,GDP per person,US$,4001.25193077703,NY.GDP.PCAP.CD
+2021,gdp_per_capita,GDP per person,US$,4517.61578018785,NY.GDP.PCAP.CD
+2022,gdp_per_capita,GDP per person,US$,4993.51487463495,NY.GDP.PCAP.CD
+2023,gdp_per_capita,GDP per person,US$,5838.63108083902,NY.GDP.PCAP.CD
+2024,gdp_per_capita,GDP per person,US$,6750.6301157724,NY.GDP.PCAP.CD
+2025,gdp_per_capita,GDP per person,US$,7108.22743246244,NY.GDP.PCAP.CD
+1993,inflation_pct,"Inflation, consumer prices",% per year,268.150488882784,FP.CPI.TOTL.ZG
+1994,inflation_pct,"Inflation, consumer prices",% per year,87.580009329808,FP.CPI.TOTL.ZG
+1995,inflation_pct,"Inflation, consumer prices",% per year,0.0435161009571922,FP.CPI.TOTL.ZG
+1996,inflation_pct,"Inflation, consumer prices",% per year,46.8899521531102,FP.CPI.TOTL.ZG
+1997,inflation_pct,"Inflation, consumer prices",% per year,36.5561148948772,FP.CPI.TOTL.ZG
+1998,inflation_pct,"Inflation, consumer prices",% per year,9.35704217716547,FP.CPI.TOTL.ZG
+1999,inflation_pct,"Inflation, consumer prices",% per year,7.56494150307377,FP.CPI.TOTL.ZG
+2000,inflation_pct,"Inflation, consumer prices",% per year,11.5955387593327,FP.CPI.TOTL.ZG
+2001,inflation_pct,"Inflation, consumer prices",% per year,6.27736020484006,FP.CPI.TOTL.ZG
+2002,inflation_pct,"Inflation, consumer prices",% per year,0.91707468718427,FP.CPI.TOTL.ZG
+2003,inflation_pct,"Inflation, consumer prices",% per year,5.12899499422419,FP.CPI.TOTL.ZG
+2004,inflation_pct,"Inflation, consumer prices",% per year,8.24115449417619,FP.CPI.TOTL.ZG
+2005,inflation_pct,"Inflation, consumer prices",% per year,12.7165674066053,FP.CPI.TOTL.ZG
+2006,inflation_pct,"Inflation, consumer prices",% per year,5.09516661663157,FP.CPI.TOTL.ZG
+2007,inflation_pct,"Inflation, consumer prices",% per year,9.63096309630964,FP.CPI.TOTL.ZG
+2008,inflation_pct,"Inflation, consumer prices",% per year,27.9556650246305,FP.CPI.TOTL.ZG
+2009,inflation_pct,"Inflation, consumer prices",% per year,7.6195059351941,FP.CPI.TOTL.ZG
+2010,inflation_pct,"Inflation, consumer prices",% per year,10.046206588165,FP.CPI.TOTL.ZG
+2011,inflation_pct,"Inflation, consumer prices",% per year,8.41121495327101,FP.CPI.TOTL.ZG
+2012,inflation_pct,"Inflation, consumer prices",% per year,14.3303348325838,FP.CPI.TOTL.ZG
+2013,inflation_pct,"Inflation, consumer prices",% per year,10.4906567588241,FP.CPI.TOTL.ZG
+2014,inflation_pct,"Inflation, consumer prices",% per year,12.2539808129759,FP.CPI.TOTL.ZG
+2015,inflation_pct,"Inflation, consumer prices",% per year,5.73568281938327,FP.CPI.TOTL.ZG
+2016,inflation_pct,"Inflation, consumer prices",% per year,0.733272227314397,FP.CPI.TOTL.ZG
+2017,inflation_pct,"Inflation, consumer prices",% per year,4.30143105302342,FP.CPI.TOTL.ZG
+2018,inflation_pct,"Inflation, consumer prices",% per year,6.82424790145521,FP.CPI.TOTL.ZG
+2019,inflation_pct,"Inflation, consumer prices",% per year,7.30106953550728,FP.CPI.TOTL.ZG
+2020,inflation_pct,"Inflation, consumer prices",% per year,3.72372306140259,FP.CPI.TOTL.ZG
+2021,inflation_pct,"Inflation, consumer prices",% per year,7.35894657888155,FP.CPI.TOTL.ZG
+2022,inflation_pct,"Inflation, consumer prices",% per year,15.1509728200804,FP.CPI.TOTL.ZG
+2023,inflation_pct,"Inflation, consumer prices",% per year,10.3475831314339,FP.CPI.TOTL.ZG
+2024,inflation_pct,"Inflation, consumer prices",% per year,6.19779901658419,FP.CPI.TOTL.ZG
+2025,inflation_pct,"Inflation, consumer prices",% per year,8.60536487369694,FP.CPI.TOTL.ZG
+1990,internet_pct,People using the internet,%,0.0,IT.NET.USER.ZS
+1995,internet_pct,People using the internet,%,0.00881,IT.NET.USER.ZS
+1996,internet_pct,People using the internet,%,0.0182,IT.NET.USER.ZS
+1997,internet_pct,People using the internet,%,0.113,IT.NET.USER.ZS
+1998,internet_pct,People using the internet,%,0.146,IT.NET.USER.ZS
+1999,internet_pct,People using the internet,%,0.508,IT.NET.USER.ZS
+2000,internet_pct,People using the internet,%,1.25565200358112,IT.NET.USER.ZS
+2001,internet_pct,People using the internet,%,1.65323823906982,IT.NET.USER.ZS
+2002,internet_pct,People using the internet,%,2.0395726034818,IT.NET.USER.ZS
+2005,internet_pct,People using the internet,%,9.0,IT.NET.USER.ZS
+2006,internet_pct,People using the internet,%,9.0,IT.NET.USER.ZS
+2007,internet_pct,People using the internet,%,9.0,IT.NET.USER.ZS
+2008,internet_pct,People using the internet,%,9.800000191,IT.NET.USER.ZS
+2009,internet_pct,People using the internet,%,10.0,IT.NET.USER.ZS
+2010,internet_pct,People using the internet,%,10.2,IT.NET.USER.ZS
+2011,internet_pct,People using the internet,%,12.4999911084745,IT.NET.USER.ZS
+2012,internet_pct,People using the internet,%,16.4,IT.NET.USER.ZS
+2013,internet_pct,People using the internet,%,17.699984237,IT.NET.USER.ZS
+2014,internet_pct,People using the internet,%,19.9424474349209,IT.NET.USER.ZS
+2015,internet_pct,People using the internet,%,22.5000041337688,IT.NET.USER.ZS
+2016,internet_pct,People using the internet,%,22.2657705007562,IT.NET.USER.ZS
+2017,internet_pct,People using the internet,%,23.71430016,IT.NET.USER.ZS
+2018,internet_pct,People using the internet,%,47.1300018848989,IT.NET.USER.ZS
+2019,internet_pct,People using the internet,%,51.079994082603,IT.NET.USER.ZS
+2020,internet_pct,People using the internet,%,62.50002848,IT.NET.USER.ZS
+2021,internet_pct,People using the internet,%,81.60682285,IT.NET.USER.ZS
+2022,internet_pct,People using the internet,%,81.07720184,IT.NET.USER.ZS
+2023,internet_pct,People using the internet,%,83.74320221,IT.NET.USER.ZS
+2024,internet_pct,People using the internet,%,85.12349701,IT.NET.USER.ZS
+1960,life_expectancy,Life expectancy,years,44.5310487804878,SP.DYN.LE00.IN
+1961,life_expectancy,Life expectancy,years,45.3926829268293,SP.DYN.LE00.IN
+1962,life_expectancy,Life expectancy,years,46.2474146341463,SP.DYN.LE00.IN
+1963,life_expectancy,Life expectancy,years,47.106243902439,SP.DYN.LE00.IN
+1964,life_expectancy,Life expectancy,years,47.9171951219512,SP.DYN.LE00.IN
+1965,life_expectancy,Life expectancy,years,48.6831463414634,SP.DYN.LE00.IN
+1966,life_expectancy,Life expectancy,years,49.3344878048781,SP.DYN.LE00.IN
+1967,life_expectancy,Life expectancy,years,50.09,SP.DYN.LE00.IN
+1968,life_expectancy,Life expectancy,years,50.7391951219512,SP.DYN.LE00.IN
+1969,life_expectancy,Life expectancy,years,51.3599756097561,SP.DYN.LE00.IN
+1970,life_expectancy,Life expectancy,years,51.9505853658537,SP.DYN.LE00.IN
+1971,life_expectancy,Life expectancy,years,52.5202195121951,SP.DYN.LE00.IN
+1972,life_expectancy,Life expectancy,years,53.0728292682927,SP.DYN.LE00.IN
+1973,life_expectancy,Life expectancy,years,53.5671463414634,SP.DYN.LE00.IN
+1974,life_expectancy,Life expectancy,years,53.9876341463415,SP.DYN.LE00.IN
+1975,life_expectancy,Life expectancy,years,54.3009756097561,SP.DYN.LE00.IN
+1976,life_expectancy,Life expectancy,years,54.5484146341463,SP.DYN.LE00.IN
+1977,life_expectancy,Life expectancy,years,54.7357804878049,SP.DYN.LE00.IN
+1978,life_expectancy,Life expectancy,years,54.8861707317073,SP.DYN.LE00.IN
+1979,life_expectancy,Life expectancy,years,55.0270487804878,SP.DYN.LE00.IN
+1980,life_expectancy,Life expectancy,years,55.1848780487805,SP.DYN.LE00.IN
+1981,life_expectancy,Life expectancy,years,55.3730487804878,SP.DYN.LE00.IN
+1982,life_expectancy,Life expectancy,years,55.5940243902439,SP.DYN.LE00.IN
+1983,life_expectancy,Life expectancy,years,55.8454146341464,SP.DYN.LE00.IN
+1984,life_expectancy,Life expectancy,years,56.1206097560976,SP.DYN.LE00.IN
+1985,life_expectancy,Life expectancy,years,56.416756097561,SP.DYN.LE00.IN
+1986,life_expectancy,Life expectancy,years,56.7378048780488,SP.DYN.LE00.IN
+1987,life_expectancy,Life expectancy,years,57.0928536585366,SP.DYN.LE00.IN
+1988,life_expectancy,Life expectancy,years,57.4803414634146,SP.DYN.LE00.IN
+1989,life_expectancy,Life expectancy,years,58.1020243902439,SP.DYN.LE00.IN
+1990,life_expectancy,Life expectancy,years,58.8011951219512,SP.DYN.LE00.IN
+1991,life_expectancy,Life expectancy,years,59.8047317073171,SP.DYN.LE00.IN
+1992,life_expectancy,Life expectancy,years,60.4307073170732,SP.DYN.LE00.IN
+1993,life_expectancy,Life expectancy,years,60.8242195121951,SP.DYN.LE00.IN
+1994,life_expectancy,Life expectancy,years,60.859,SP.DYN.LE00.IN
+1995,life_expectancy,Life expectancy,years,60.892512195122,SP.DYN.LE00.IN
+1996,life_expectancy,Life expectancy,years,60.994,SP.DYN.LE00.IN
+1997,life_expectancy,Life expectancy,years,61.414512195122,SP.DYN.LE00.IN
+1998,life_expectancy,Life expectancy,years,62.0830731707317,SP.DYN.LE00.IN
+1999,life_expectancy,Life expectancy,years,62.7895365853659,SP.DYN.LE00.IN
+2000,life_expectancy,Life expectancy,years,63.2104878048781,SP.DYN.LE00.IN
+2001,life_expectancy,Life expectancy,years,63.3917073170732,SP.DYN.LE00.IN
+2002,life_expectancy,Life expectancy,years,63.540243902439,SP.DYN.LE00.IN
+2003,life_expectancy,Life expectancy,years,63.5753658536585,SP.DYN.LE00.IN
+2004,life_expectancy,Life expectancy,years,64.630243902439,SP.DYN.LE00.IN
+2005,life_expectancy,Life expectancy,years,65.2807317073171,SP.DYN.LE00.IN
+2006,life_expectancy,Life expectancy,years,65.9021951219512,SP.DYN.LE00.IN
+2007,life_expectancy,Life expectancy,years,66.5934146341464,SP.DYN.LE00.IN
+2008,life_expectancy,Life expectancy,years,67.2460975609756,SP.DYN.LE00.IN
+2009,life_expectancy,Life expectancy,years,67.9690243902439,SP.DYN.LE00.IN
+2010,life_expectancy,Life expectancy,years,68.5056097560976,SP.DYN.LE00.IN
+2011,life_expectancy,Life expectancy,years,69.109268292683,SP.DYN.LE00.IN
+2012,life_expectancy,Life expectancy,years,69.500243902439,SP.DYN.LE00.IN
+2013,life_expectancy,Life expectancy,years,70.0980487804878,SP.DYN.LE00.IN
+2014,life_expectancy,Life expectancy,years,70.5831707317073,SP.DYN.LE00.IN
+2015,life_expectancy,Life expectancy,years,70.810243902439,SP.DYN.LE00.IN
+2016,life_expectancy,Life expectancy,years,70.2239024390244,SP.DYN.LE00.IN
+2017,life_expectancy,Life expectancy,years,70.5434146341463,SP.DYN.LE00.IN
+2018,life_expectancy,Life expectancy,years,70.8270731707317,SP.DYN.LE00.IN
+2019,life_expectancy,Life expectancy,years,71.0531707317073,SP.DYN.LE00.IN
+2020,life_expectancy,Life expectancy,years,71.3490243902439,SP.DYN.LE00.IN
+2021,life_expectancy,Life expectancy,years,71.6451219512195,SP.DYN.LE00.IN
+2022,life_expectancy,Life expectancy,years,71.9007317073171,SP.DYN.LE00.IN
+2023,life_expectancy,Life expectancy,years,72.1224390243902,SP.DYN.LE00.IN
+2024,life_expectancy,Life expectancy,years,72.3980487804878,SP.DYN.LE00.IN
+1960,mobile_per100,Mobile subscriptions per 100 people,per 100,0.0,IT.CEL.SETS.P2
+1965,mobile_per100,Mobile subscriptions per 100 people,per 100,0.0,IT.CEL.SETS.P2
+1970,mobile_per100,Mobile subscriptions per 100 people,per 100,0.0,IT.CEL.SETS.P2
+1975,mobile_per100,Mobile subscriptions per 100 people,per 100,0.0,IT.CEL.SETS.P2
+1976,mobile_per100,Mobile subscriptions per 100 people,per 100,0.0,IT.CEL.SETS.P2
+1977,mobile_per100,Mobile subscriptions per 100 people,per 100,0.0,IT.CEL.SETS.P2
+1978,mobile_per100,Mobile subscriptions per 100 people,per 100,0.0,IT.CEL.SETS.P2
+1979,mobile_per100,Mobile subscriptions per 100 people,per 100,0.0,IT.CEL.SETS.P2
+1980,mobile_per100,Mobile subscriptions per 100 people,per 100,0.0,IT.CEL.SETS.P2
+1981,mobile_per100,Mobile subscriptions per 100 people,per 100,0.0,IT.CEL.SETS.P2
+1982,mobile_per100,Mobile subscriptions per 100 people,per 100,0.0,IT.CEL.SETS.P2
+1983,mobile_per100,Mobile subscriptions per 100 people,per 100,0.0,IT.CEL.SETS.P2
+1984,mobile_per100,Mobile subscriptions per 100 people,per 100,0.0,IT.CEL.SETS.P2
+1985,mobile_per100,Mobile subscriptions per 100 people,per 100,0.0,IT.CEL.SETS.P2
+1986,mobile_per100,Mobile subscriptions per 100 people,per 100,0.0,IT.CEL.SETS.P2
+1987,mobile_per100,Mobile subscriptions per 100 people,per 100,0.0,IT.CEL.SETS.P2
+1988,mobile_per100,Mobile subscriptions per 100 people,per 100,0.0,IT.CEL.SETS.P2
+1989,mobile_per100,Mobile subscriptions per 100 people,per 100,0.0,IT.CEL.SETS.P2
+1990,mobile_per100,Mobile subscriptions per 100 people,per 100,0.0,IT.CEL.SETS.P2
+1991,mobile_per100,Mobile subscriptions per 100 people,per 100,0.0,IT.CEL.SETS.P2
+1992,mobile_per100,Mobile subscriptions per 100 people,per 100,0.0,IT.CEL.SETS.P2
+1993,mobile_per100,Mobile subscriptions per 100 people,per 100,0.0,IT.CEL.SETS.P2
+1994,mobile_per100,Mobile subscriptions per 100 people,per 100,0.0,IT.CEL.SETS.P2
+1995,mobile_per100,Mobile subscriptions per 100 people,per 100,0.0,IT.CEL.SETS.P2
+1996,mobile_per100,Mobile subscriptions per 100 people,per 100,0.038183598,IT.CEL.SETS.P2
+1997,mobile_per100,Mobile subscriptions per 100 people,per 100,0.083971129,IT.CEL.SETS.P2
+1998,mobile_per100,Mobile subscriptions per 100 people,per 100,0.375527826,IT.CEL.SETS.P2
+1999,mobile_per100,Mobile subscriptions per 100 people,per 100,1.423190067,IT.CEL.SETS.P2
+2000,mobile_per100,Mobile subscriptions per 100 people,per 100,6.29688552620539,IT.CEL.SETS.P2
+2001,mobile_per100,Mobile subscriptions per 100 people,per 100,7.87020220365662,IT.CEL.SETS.P2
+2002,mobile_per100,Mobile subscriptions per 100 people,per 100,8.63974080777577,IT.CEL.SETS.P2
+2003,mobile_per100,Mobile subscriptions per 100 people,per 100,12.6496695819066,IT.CEL.SETS.P2
+2004,mobile_per100,Mobile subscriptions per 100 people,per 100,16.8592174038547,IT.CEL.SETS.P2
+2005,mobile_per100,Mobile subscriptions per 100 people,per 100,21.7365116925906,IT.CEL.SETS.P2
+2006,mobile_per100,Mobile subscriptions per 100 people,per 100,29.9796189659682,IT.CEL.SETS.P2
+2007,mobile_per100,Mobile subscriptions per 100 people,per 100,45.8051776001595,IT.CEL.SETS.P2
+2008,mobile_per100,Mobile subscriptions per 100 people,per 100,66.9284063613147,IT.CEL.SETS.P2
+2009,mobile_per100,Mobile subscriptions per 100 people,per 100,84.3807849396284,IT.CEL.SETS.P2
+2010,mobile_per100,Mobile subscriptions per 100 people,per 100,92.9207634213904,IT.CEL.SETS.P2
+2011,mobile_per100,Mobile subscriptions per 100 people,per 100,107.181059165519,IT.CEL.SETS.P2
+2012,mobile_per100,Mobile subscriptions per 100 people,per 100,120.738848253543,IT.CEL.SETS.P2
+2013,mobile_per100,Mobile subscriptions per 100 people,per 100,100.901264814345,IT.CEL.SETS.P2
+2014,mobile_per100,Mobile subscriptions per 100 people,per 100,103.920441847843,IT.CEL.SETS.P2
+2015,mobile_per100,Mobile subscriptions per 100 people,per 100,103.078420951136,IT.CEL.SETS.P2
+2016,mobile_per100,Mobile subscriptions per 100 people,per 100,110.745846833017,IT.CEL.SETS.P2
+2017,mobile_per100,Mobile subscriptions per 100 people,per 100,125.18399904135,IT.CEL.SETS.P2
+2018,mobile_per100,Mobile subscriptions per 100 people,per 100,133.283865358717,IT.CEL.SETS.P2
+2019,mobile_per100,Mobile subscriptions per 100 people,per 100,136.719198864644,IT.CEL.SETS.P2
+2020,mobile_per100,Mobile subscriptions per 100 people,per 100,132.610273840436,IT.CEL.SETS.P2
+2021,mobile_per100,Mobile subscriptions per 100 people,per 100,140.352142155192,IT.CEL.SETS.P2
+2022,mobile_per100,Mobile subscriptions per 100 people,per 100,142.808581769425,IT.CEL.SETS.P2
+2023,mobile_per100,Mobile subscriptions per 100 people,per 100,141.08481753135,IT.CEL.SETS.P2
+2024,mobile_per100,Mobile subscriptions per 100 people,per 100,140.670025377351,IT.CEL.SETS.P2
+1960,population,Population,people,977595.0,SP.POP.TOTL
+1961,population,Population,people,1009284.0,SP.POP.TOTL
+1962,population,Population,people,1041444.0,SP.POP.TOTL
+1963,population,Population,people,1071362.0,SP.POP.TOTL
+1964,population,Population,people,1100234.0,SP.POP.TOTL
+1965,population,Population,people,1131177.0,SP.POP.TOTL
+1966,population,Population,people,1163754.0,SP.POP.TOTL
+1967,population,Population,people,1196996.0,SP.POP.TOTL
+1968,population,Population,people,1229930.0,SP.POP.TOTL
+1969,population,Population,people,1262284.0,SP.POP.TOTL
+1970,population,Population,people,1295272.0,SP.POP.TOTL
+1971,population,Population,people,1330071.0,SP.POP.TOTL
+1972,population,Population,people,1366821.0,SP.POP.TOTL
+1973,population,Population,people,1405502.0,SP.POP.TOTL
+1974,population,Population,people,1446050.0,SP.POP.TOTL
+1975,population,Population,people,1488296.0,SP.POP.TOTL
+1976,population,Population,people,1531945.0,SP.POP.TOTL
+1977,population,Population,people,1576245.0,SP.POP.TOTL
+1978,population,Population,people,1619468.0,SP.POP.TOTL
+1979,population,Population,people,1660659.0,SP.POP.TOTL
+1980,population,Population,people,1701335.0,SP.POP.TOTL
+1981,population,Population,people,1742857.0,SP.POP.TOTL
+1982,population,Population,people,1785364.0,SP.POP.TOTL
+1983,population,Population,people,1829092.0,SP.POP.TOTL
+1984,population,Population,people,1874349.0,SP.POP.TOTL
+1985,population,Population,people,1921514.0,SP.POP.TOTL
+1986,population,Population,people,1970965.0,SP.POP.TOTL
+1987,population,Population,people,2022800.0,SP.POP.TOTL
+1988,population,Population,people,2076322.0,SP.POP.TOTL
+1989,population,Population,people,2124185.0,SP.POP.TOTL
+1990,population,Population,people,2098710.0,SP.POP.TOTL
+1991,population,Population,people,2165342.0,SP.POP.TOTL
+1992,population,Population,people,2167790.0,SP.POP.TOTL
+1993,population,Population,people,2165130.0,SP.POP.TOTL
+1994,population,Population,people,2189395.0,SP.POP.TOTL
+1995,population,Population,people,2224945.0,SP.POP.TOTL
+1996,population,Population,people,2259507.0,SP.POP.TOTL
+1997,population,Population,people,2291750.0,SP.POP.TOTL
+1998,population,Population,people,2323809.0,SP.POP.TOTL
+1999,population,Population,people,2356813.0,SP.POP.TOTL
+2000,population,Population,people,2388299.0,SP.POP.TOTL
+2001,population,Population,people,2417751.0,SP.POP.TOTL
+2002,population,Population,people,2449027.0,SP.POP.TOTL
+2003,population,Population,people,2480374.0,SP.POP.TOTL
+2004,population,Population,people,2508412.0,SP.POP.TOTL
+2005,population,Population,people,2536407.0,SP.POP.TOTL
+2006,population,Population,people,2567168.0,SP.POP.TOTL
+2007,population,Population,people,2601850.0,SP.POP.TOTL
+2008,population,Population,people,2643201.0,SP.POP.TOTL
+2009,population,Population,people,2691115.0,SP.POP.TOTL
+2010,population,Population,people,2738622.0,SP.POP.TOTL
+2011,population,Population,people,2786317.0,SP.POP.TOTL
+2012,population,Population,people,2839705.0,SP.POP.TOTL
+2013,population,Population,people,2899011.0,SP.POP.TOTL
+2014,population,Population,people,2963113.0,SP.POP.TOTL
+2015,population,Population,people,3026864.0,SP.POP.TOTL
+2016,population,Population,people,3088856.0,SP.POP.TOTL
+2017,population,Population,people,3148917.0,SP.POP.TOTL
+2018,population,Population,people,3208189.0,SP.POP.TOTL
+2019,population,Population,people,3267673.0,SP.POP.TOTL
+2020,population,Population,people,3327204.0,SP.POP.TOTL
+2021,population,Population,people,3383741.0,SP.POP.TOTL
+2022,population,Population,people,3433748.0,SP.POP.TOTL
+2023,population,Population,people,3481145.0,SP.POP.TOTL
+2024,population,Population,people,3524788.0,SP.POP.TOTL
+2025,population,Population,people,3568978.0,SP.POP.TOTL
+1960,urban_pct,People living in cities,%,36.8733274532813,SP.URB.TOTL.IN.ZS
+1961,urban_pct,People living in cities,%,38.80677759772,SP.URB.TOTL.IN.ZS
+1962,urban_pct,People living in cities,%,40.2806586563443,SP.URB.TOTL.IN.ZS
+1963,urban_pct,People living in cities,%,41.1813579456561,SP.URB.TOTL.IN.ZS
+1964,urban_pct,People living in cities,%,41.826885212389,SP.URB.TOTL.IN.ZS
+1965,urban_pct,People living in cities,%,42.3462142241902,SP.URB.TOTL.IN.ZS
+1966,urban_pct,People living in cities,%,42.7973816432951,SP.URB.TOTL.IN.ZS
+1967,urban_pct,People living in cities,%,43.2404852023991,SP.URB.TOTL.IN.ZS
+1968,urban_pct,People living in cities,%,43.7356226341978,SP.URB.TOTL.IN.ZS
+1969,urban_pct,People living in cities,%,44.331730917386,SP.URB.TOTL.IN.ZS
+1970,urban_pct,People living in cities,%,44.9930792299275,SP.URB.TOTL.IN.ZS
+1971,urban_pct,People living in cities,%,45.6969720522263,SP.URB.TOTL.IN.ZS
+1972,urban_pct,People living in cities,%,46.4326677644728,SP.URB.TOTL.IN.ZS
+1973,urban_pct,People living in cities,%,47.1889284549296,SP.URB.TOTL.IN.ZS
+1974,urban_pct,People living in cities,%,47.9545162118592,SP.URB.TOTL.IN.ZS
+1975,urban_pct,People living in cities,%,48.7181931235241,SP.URB.TOTL.IN.ZS
+1976,urban_pct,People living in cities,%,49.4687212781871,SP.URB.TOTL.IN.ZS
+1977,urban_pct,People living in cities,%,50.1948627641106,SP.URB.TOTL.IN.ZS
+1978,urban_pct,People living in cities,%,50.8853796695573,SP.URB.TOTL.IN.ZS
+1979,urban_pct,People living in cities,%,51.5538825486345,SP.URB.TOTL.IN.ZS
+1980,urban_pct,People living in cities,%,52.2631576847571,SP.URB.TOTL.IN.ZS
+1981,urban_pct,People living in cities,%,53.0259501542883,SP.URB.TOTL.IN.ZS
+1982,urban_pct,People living in cities,%,53.8028834331512,SP.URB.TOTL.IN.ZS
+1983,urban_pct,People living in cities,%,54.562735777944,SP.URB.TOTL.IN.ZS
+1984,urban_pct,People living in cities,%,55.2742854452647,SP.URB.TOTL.IN.ZS
+1985,urban_pct,People living in cities,%,55.9063106917116,SP.URB.TOTL.IN.ZS
+1986,urban_pct,People living in cities,%,56.4275897738825,SP.URB.TOTL.IN.ZS
+1987,urban_pct,People living in cities,%,56.8069009483758,SP.URB.TOTL.IN.ZS
+1988,urban_pct,People living in cities,%,57.0130224717894,SP.URB.TOTL.IN.ZS
+1989,urban_pct,People living in cities,%,57.0385186487266,SP.URB.TOTL.IN.ZS
+1990,urban_pct,People living in cities,%,57.0217516034624,SP.URB.TOTL.IN.ZS
+1991,urban_pct,People living in cities,%,56.9900793630989,SP.URB.TOTL.IN.ZS
+1992,urban_pct,People living in cities,%,56.9476949363892,SP.URB.TOTL.IN.ZS
+1993,urban_pct,People living in cities,%,56.8981528530866,SP.URB.TOTL.IN.ZS
+1994,urban_pct,People living in cities,%,56.8450076429443,SP.URB.TOTL.IN.ZS
+1995,urban_pct,People living in cities,%,56.7918138357155,SP.URB.TOTL.IN.ZS
+1996,urban_pct,People living in cities,%,56.7421259611535,SP.URB.TOTL.IN.ZS
+1997,urban_pct,People living in cities,%,56.6994985490115,SP.URB.TOTL.IN.ZS
+1998,urban_pct,People living in cities,%,56.6674861290427,SP.URB.TOTL.IN.ZS
+1999,urban_pct,People living in cities,%,56.6496432310004,SP.URB.TOTL.IN.ZS
+2000,urban_pct,People living in cities,%,56.7305447074496,SP.URB.TOTL.IN.ZS
+2001,urban_pct,People living in cities,%,57.2155913875612,SP.URB.TOTL.IN.ZS
+2002,urban_pct,People living in cities,%,58.1310120482033,SP.URB.TOTL.IN.ZS
+2003,urban_pct,People living in cities,%,59.3546986563236,SP.URB.TOTL.IN.ZS
+2004,urban_pct,People living in cities,%,60.7829994587671,SP.URB.TOTL.IN.ZS
+2005,urban_pct,People living in cities,%,62.3122627023789,SP.URB.TOTL.IN.ZS
+2006,urban_pct,People living in cities,%,63.8388366340039,SP.URB.TOTL.IN.ZS
+2007,urban_pct,People living in cities,%,65.2590695004873,SP.URB.TOTL.IN.ZS
+2008,urban_pct,People living in cities,%,66.4693095486742,SP.URB.TOTL.IN.ZS
+2009,urban_pct,People living in cities,%,67.3659050254095,SP.URB.TOTL.IN.ZS
+2010,urban_pct,People living in cities,%,67.8298018313254,SP.URB.TOTL.IN.ZS
+2011,urban_pct,People living in cities,%,67.9196058798676,SP.URB.TOTL.IN.ZS
+2012,urban_pct,People living in cities,%,67.9522782537785,SP.URB.TOTL.IN.ZS
+2013,urban_pct,People living in cities,%,67.9776750055915,SP.URB.TOTL.IN.ZS
+2014,urban_pct,People living in cities,%,67.9941357229626,SP.URB.TOTL.IN.ZS
+2015,urban_pct,People living in cities,%,67.9999999906095,SP.URB.TOTL.IN.ZS
+2016,urban_pct,People living in cities,%,67.9776754820979,SP.URB.TOTL.IN.ZS
+2017,urban_pct,People living in cities,%,67.9260583223672,SP.URB.TOTL.IN.ZS
+2018,urban_pct,People living in cities,%,67.8683444833372,SP.URB.TOTL.IN.ZS
+2019,urban_pct,People living in cities,%,67.8277299551557,SP.URB.TOTL.IN.ZS
+2020,urban_pct,People living in cities,%,68.0894771770775,SP.URB.TOTL.IN.ZS
+2021,urban_pct,People living in cities,%,69.2153244018555,SP.URB.TOTL.IN.ZS
+2022,urban_pct,People living in cities,%,69.783805847168,SP.URB.TOTL.IN.ZS
+2023,urban_pct,People living in cities,%,70.4464492797852,SP.URB.TOTL.IN.ZS
+2024,urban_pct,People living in cities,%,70.9566040039062,SP.URB.TOTL.IN.ZS
+2025,urban_pct,People living in cities,%,71.1450719126123,SP.URB.TOTL.IN.ZS
