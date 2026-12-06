@@ -10,6 +10,7 @@ Outputs (in data/):
 
 Run once:  python fetch_data.py
 """
+import sys
 import time
 from datetime import date, timedelta
 from pathlib import Path
@@ -97,6 +98,6 @@ def fetch_indicators():
 
 if __name__ == "__main__":
     DATA.mkdir(exist_ok=True)
-    if "--weather-only" not in __import__("sys").argv:
+    if "--weather-only" not in sys.argv:
         fetch_indicators()
     fetch_weather()
